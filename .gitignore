@@ -1,3 +1,44 @@
+# Node / Expo / React Native ignores
+node_modules/
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# Metro / caches
+.cache/
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android
+android/app/build/
+android/build/
+*.iml
+*.keystore
+
+# iOS
+ios/build/
+ios/Pods/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+.env.*
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
 # dependencies
